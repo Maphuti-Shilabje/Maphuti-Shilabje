@@ -1,25 +1,38 @@
-### Hi there, I'm Maphuti 👋
+### Hi, I'm Maphuti 👋
 
-I'm a deeply passionate for building robust, scalable software and intelligent systems. I enjoy tackling complex problems, from low-level C++ performance optimization to training machine learning models in PyTorch.
-
----
-
-🔧 **Core Tech Stack & Skills**
-
-*   **Languages:** Python, Java, C++, JavaScript/TypeScript, SQL
-*   **AI/ML:** PyTorch, Reinforcement Learning (Q-Learning), Computer Vision
-*   **Back-End:** Parallel Programming (Java Fork/Join), Concurrency, REST APIs
-*   **Front-End:** Next.js, React, Tailwind CSS
-*   **Developer Tools:** Git, Docker, Makefile, Linux Environment
+I build robust, scalable software and intelligent systems — from low-level C++ performance optimization to multi-agent AI orchestration platforms.
 
 ---
 
-🚀 **Currently Seeking...**
+**What I work with:**
 
-I'm actively seeking a **Software Engineering Program** where I can contribute to a collaborative, fast-paced team and grow my skills in building impactful technology.
+- **Languages:** Python, Java, C++, TypeScript, JavaScript, SQL, Kotlin
+- **AI/ML:** Multi-Agent Orchestration, LLM Integration (Claude, OpenAI), Vector Databases (pgvector), Reinforcement Learning, ONNX Embeddings
+- **Backend:** FastAPI, Node.js, Celery, Redis Streams, WebSockets, REST APIs
+- **Frontend:** Next.js, React, Tailwind CSS, DuckDB-Wasm
+- **Infra:** Docker, PostgreSQL, Linux VPS, Grafana, OpenTelemetry, Caddy
 
 ---
 
-📫 **How to reach me:**
+**Highlighted Projects:**
 
-*   **LinkedIn:** [linkedin.com/in/maphuti-shilabje](https://www.linkedin.com/in/maphuti-shilabje-997841241/)
+- **[Amber](https://github.com/Maphuti-Shilabje/amber)** — Personal memory vault with hybrid search (BM25 + vector embeddings via Reciprocal Rank Fusion), CLI, web omnibox, and browser extension.
+- **[Job Harness](https://github.com/Maphuti-Shilabje/job-harness)** — Agentic job-application pipeline sourcing from 5 ATS APIs, LLM-scored fit ranking, tailored resumes, and human-in-the-loop browser automation.
+- **[Aegis](https://github.com/Maphuti-Shilabje/aegis)** — Multi-agent automation platform with Celery, Redis Streams, OpenTelemetry, and HITL policy engines.
+- **[FRETAK Protocol](https://github.com/Maphuti-Shilabje/fretak)** — 9-container microservice fleet with AI translation (Meta NLLB) on bare-metal Linux VPS.
+- **[SmartDocs](https://github.com/Maphuti-Shilabje/smart-docs)** — Multi-format RAG pipeline with hybrid semantic/keyword search and citation-backed responses.
+- **[AgentSwarm](https://github.com/Maphuti-Shilabje/agent-swarm)** — Multi-agent orchestration framework with specialized agents and Redis Streams messaging.
+- **[Posthoc Terminal](https://github.com/Maphuti-Shilabje/posthoc-terminal)** — In-browser analytical environment querying millions of records at 60 FPS via DuckDB-Wasm.
+
+---
+
+**Awards:**
+
+- 🥇 1st Place — Entelect University Cup II (2025)
+- 🥈 2nd Place — Predictive Insights Hackathon (2025)
+
+---
+
+**Currently seeking:** Remote AI Automation / Agentic Python / Software Engineering roles — flexible schedules preferred.
+
+📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/maphuti-shilabje-997841241/) · [GitHub](https://github.com/Maphuti-Shilabje)
